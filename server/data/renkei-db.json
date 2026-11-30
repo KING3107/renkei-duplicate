@@ -40,7 +40,7 @@
       "roomId": "BMUPEXMA",
       "defaultLanguage": "cpp",
       "createdAt": "2026-11-25T18:37:54.909Z",
-      "updatedAt": "2026-11-30T15:20:50.854Z",
+      "updatedAt": "2026-11-30T15:45:59.049Z",
       "env": {
         "runtimeVersions": {
           "node": "20.x",
@@ -96,9 +96,9 @@
       "name": "main.cpp",
       "type": "file",
       "parentId": null,
-      "content": "\n#include <iostream>\nusing namespace std;\n\nint main() {\n  cout<<\"hello world\"<<endl;\n  cout<<\"i am shivam kumar sharma\"<<endl;\n  cout<<\"i am manas jha \"<<endl;\n  cout<<\" i am prakhar singh raghuvanshi\"<<endl;\n  cout<<\"i love avanti  gaikwad\"<<endl;\n}\n",
+      "content": "\n#include <iostream>\nusing namespace std;\n\nint main() {\n  cout<<\"hello world\"<<endl;\n  cout<<\"i am shivam kumar sharma\"<<endl;\n  cout<<\"i am manas jha \"<<endl;\n  cout<<\" i am prakhar singh raghuvanshi\"<<endl;\n  cout<<\"i love avanti  gaikwad\"<<endl;\n  cout<<\"i am piyush\"<<endl;\n}\n",
       "language": "python",
-      "updatedAt": "2026-11-30T15:20:50.854Z",
+      "updatedAt": "2026-11-30T15:45:59.049Z",
       "updatedBy": "user-demo-1"
     },
     {
@@ -197,6 +197,42 @@
     }
   ],
   "executions": [
+    {
+      "id": "exec-abb089da",
+      "projectId": "proj-ed962675",
+      "userId": "user-demo-1",
+      "userName": "Demo Developer",
+      "fileId": "file-311e5c63",
+      "filePath": "main.cpp",
+      "language": "python",
+      "code": "\n#include <iostream>\nusing namespace std;\n\nint main() {\n  cout<<\"hello world\"<<endl;\n  cout<<\"i am shivam kumar sharma\"<<endl;\n  cout<<\"i am manas jha \"<<endl;\n  cout<<\" i am prakhar singh raghuvanshi\"<<endl;\n  cout<<\"i love avanti  gaikwad\"<<endl;\n  cout<<\"i am piyush\"<<endl;\n}\n",
+      "stdin": "",
+      "args": [],
+      "stdout": "hello world\r\ni am shivam kumar sharma\r\ni am manas jha \r\n i am prakhar singh raghuvanshi\r\ni love avanti  gaikwad\r\ni am piyush\r\n",
+      "stderr": "",
+      "exitCode": 0,
+      "durationMs": 1930,
+      "status": "success",
+      "createdAt": "2026-11-30T15:46:02.847Z"
+    },
+    {
+      "id": "exec-0eaa461a",
+      "projectId": "proj-ed962675",
+      "userId": "user-demo-1",
+      "userName": "Demo Developer",
+      "fileId": "file-311e5c63",
+      "filePath": "main.cpp",
+      "language": "python",
+      "code": "\n#include <iostream>\nusing namespace std;\n\nint main() {\n  cout<<\"hello world\"<<endl;\n  cout<<\"i am shivam kumar sharma\"<<endl;\n  cout<<\"i am manas jha \"<<endl;\n  cout<<\" i am prakhar singh raghuvanshi\"<<endl;\n  cout<<\"i love avanti  gaikwad\"<<endl;\n  cout<<\"\"\n}\n",
+      "stdin": "",
+      "args": [],
+      "stdout": "",
+      "stderr": "C:\\Users\\admin\\AppData\\Local\\Temp\\renkei-exec-6XCDmS\\main.cpp: In function 'int main()':\r\nC:\\Users\\admin\\AppData\\Local\\Temp\\renkei-exec-6XCDmS\\main.cpp:12:1: error: expected ';' before '}' token\r\n }\r\n ^\r\n",
+      "exitCode": 1,
+      "durationMs": 1196,
+      "status": "error",
+      "createdAt": "2026-11-30T15:45:34.958Z"
+    },
     {
       "id": "exec-a7780b68",
       "projectId": "proj-ed962675",
@@ -527,11 +563,11 @@
       "breakpoints": {},
       "watchExpressions": [],
       "activeError": {
-        "message": "C:\\Users\\admin\\AppData\\Local\\Temp\\renkei-exec-N2U0AH\\main.cpp:10:9: warning: missing terminating \" character\r",
-        "stack": "C:\\Users\\admin\\AppData\\Local\\Temp\\renkei-exec-N2U0AH\\main.cpp:10:9: warning: missing terminating \" character\r\n   cout<<\"i love avanti  gaikwad<<endl;\r\n         ^\r\nC:\\Users\\admin\\AppData\\Local\\Temp\\renkei-exec-N2U0AH\\main.cpp:10:9: error: missing terminating \" character\r\n   cout<<\"i love avanti  gaikwad<<endl;\r\n         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\nC:\\Users\\admin\\AppData\\Local\\Temp\\renkei-exec-N2U0AH\\main.cpp: In function 'int main()':\r\nC:\\Users\\admin\\AppData\\Local\\Temp\\renkei-exec-N2U0AH\\main.cpp:11:1: error: expected primary-expression before '}' token\r\n }\r\n ^\r\n",
+        "message": "C:\\Users\\admin\\AppData\\Local\\Temp\\renkei-exec-6XCDmS\\main.cpp: In function 'int main()':\r",
+        "stack": "C:\\Users\\admin\\AppData\\Local\\Temp\\renkei-exec-6XCDmS\\main.cpp: In function 'int main()':\r\nC:\\Users\\admin\\AppData\\Local\\Temp\\renkei-exec-6XCDmS\\main.cpp:12:1: error: expected ';' before '}' token\r\n }\r\n ^\r\n",
         "line": 1,
         "filePath": "main.cpp",
-        "timestamp": "2026-11-30T15:19:20.701Z"
+        "timestamp": "2026-11-30T15:45:34.958Z"
       }
     }
   }
