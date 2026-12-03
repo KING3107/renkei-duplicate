@@ -7,13 +7,15 @@ export const IS_DEV_ENV =
 	process.env.NEXT_PUBLIC_ENV === "development" ||
 	process.env.NODE_ENV === "development";
 
-export const BASE_CLIENT_URL = IS_DEV_ENV
-	? "http://localhost:3000"
-	: (process.env.NEXT_PUBLIC_CLIENT_BASE_URL ?? "http://localhost:3000");
+export const BASE_CLIENT_URL =
+	typeof window !== "undefined" && window.location?.origin
+		? window.location.origin
+		: (process.env.NEXT_PUBLIC_CLIENT_BASE_URL ?? "http://localhost:3000");
 
-export const BASE_SERVER_URL = IS_DEV_ENV
-	? "http://localhost:3001"
-	: (process.env.NEXT_PUBLIC_API_BASE_URL ?? "http://localhost:3001");
+export const BASE_SERVER_URL =
+	typeof window !== "undefined" && window.location?.hostname
+		? `${window.location.protocol}//${window.location.hostname}:3001`
+		: (process.env.NEXT_PUBLIC_API_BASE_URL ?? "http://localhost:3001");
 
 export const GITHUB_API_URL = "https://api.github.com";
 export const GITHUB_OAUTH_URL = "https://github.com/login/oauth";
@@ -23,7 +25,10 @@ export const GITHUB_CLIENT_SECRET = IS_DEV_ENV
 	? process.env.GITHUB_CLIENT_SECRET_DEV
 	: process.env.GITHUB_CLIENT_SECRET_PROD;
 
-export const PISTON_API_URL = process.env.NEXT_PUBLIC_PISTON_API_URL ?? "";
+export const JUDGE0_BASE_URL =
+	process.env.NEXT_PUBLIC_JUDGE0_BASE_URL ??
+	process.env.JUDGE0_BASE_URL ??
+	"";
 
 export const NAME_MAX_LENGTH = 64;
 

@@ -42,7 +42,7 @@ const AboutPopover = () => (
 				<p>About code execution</p>
 			</TooltipContent>
 		</Tooltip>
-		<PopoverContent className="w-[340px]" sideOffset={8}>
+		<PopoverContent className="w-[min(340px,calc(100vw-1rem))]" sideOffset={8}>
 			<div className="space-y-4">
 				<div className="space-y-2">
 					<h4 className="font-medium">Code Execution</h4>
@@ -65,12 +65,13 @@ const AboutPopover = () => (
 						Powered by{" "}
 						<a
 							className="transition-all! font-medium text-foreground underline underline-offset-2 hover:text-muted-foreground"
-							href="https://github.com/engineer-man/piston"
+							href="https://judge0.com"
 							rel="noopener noreferrer"
 							target="_blank"
 						>
-							Piston
-						</a>
+							Judge0
+						</a>{" "}
+						(Base64 + Token Polling)
 					</p>
 				</div>
 			</div>
